@@ -156,7 +156,7 @@
           <mxGeometry x="264" y="292" width="200" height="32" as="geometry" />
         </mxCell>
         <mxCell id="note2" value="无人抓渣行车→皮带→微粉渣场【原文】&lt;br&gt;渣场含水/堆存周期影响入磨水分&lt;br&gt;【示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="264" y="448" width="200" height="60" as="geometry" />
+          <mxGeometry x="700" y="442" width="200" height="60" as="geometry" />
         </mxCell>
         <mxCell id="note3" value="玻璃体≥85%、密度≥2.8g/cm³、放射&lt;br&gt;性IRa/Iγ≤1.0&lt;br&gt;【公开·GB/T18046-2017】&lt;br&gt;不合格→退货/改判用途【原文+示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
           <mxGeometry x="1144" y="611" width="200" height="74" as="geometry" />
