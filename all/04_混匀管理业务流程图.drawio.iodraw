@@ -111,7 +111,7 @@
         <mxCell id="v_n2" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;系统自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;物料成分查询&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="272" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n3" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;生产技术部 / 铁厂等&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;每周二配料会&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n3" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;生产技术部 / 铁厂/财务/供销&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;每周二配料会&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="63" y="442" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n4" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;生产技术部&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;方案确认？&lt;br&gt;σ达标/驳回&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
