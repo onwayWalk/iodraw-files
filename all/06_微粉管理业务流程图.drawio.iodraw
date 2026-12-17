@@ -46,7 +46,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1118" y="649" />
-              <mxPoint x="686" y="649" />
+              <mxPoint x="685" y="649" />
             </Array>
             <mxPoint x="1118" y="648" as="sourcePoint" />
             <mxPoint x="685" y="478" as="targetPoint" />
