@@ -124,7 +124,7 @@
         <mxCell id="v_n5" value="&lt;b style=&quot;color: rgb(29, 78, 137); font-size: 11px;&quot;&gt;微粉主控工&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;立磨&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="503" y="1122" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_d2" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;比表面积达标？&lt;br&gt;S95≥400&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
+        <mxCell id="v_d2" value="&lt;font color=&quot;#6b7280&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;品保检化验&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;比表面积达标？&lt;br&gt;S95≥400&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
           <mxGeometry x="496" y="1282" width="192" height="92" as="geometry" />
         </mxCell>
         <mxCell id="v_d3" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;成品质量合格？&lt;br&gt;含水/烧失/Cl&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
