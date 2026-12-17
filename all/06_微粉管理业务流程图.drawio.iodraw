@@ -1,5 +1,5 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
-  <diagram id="diagram-6" name="微粉管理业务流程图">
+  <diagram id="diagram-7" name="提锌管理业务流程图">
     <mxGraphModel dx="1434" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1350" pageHeight="2328" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -7,178 +7,212 @@
         <mxCell id="lane0" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFD5DC;strokeWidth=1;" parent="1" vertex="1">
           <mxGeometry x="30" y="41" width="440" height="2245" as="geometry" />
         </mxCell>
-        <mxCell id="laneh0" value="高炉 / 渣场" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#B8C0CA;strokeWidth=1;fontSize=12.5;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
+        <mxCell id="laneh0" value="除尘 / 输灰" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#B8C0CA;strokeWidth=1;fontSize=12.5;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
           <mxGeometry x="30" y="41" width="440" height="38" as="geometry" />
         </mxCell>
         <mxCell id="lane1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFBFC;strokeColor=#CFD5DC;strokeWidth=1;" parent="1" vertex="1">
           <mxGeometry x="470" y="41" width="440" height="2245" as="geometry" />
         </mxCell>
-        <mxCell id="laneh1" value="微粉工序（现场）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#B8C0CA;strokeWidth=1;fontSize=12.5;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
+        <mxCell id="laneh1" value="回转窑作业" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#B8C0CA;strokeWidth=1;fontSize=12.5;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
           <mxGeometry x="470" y="41" width="440" height="38" as="geometry" />
         </mxCell>
         <mxCell id="lane2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFD5DC;strokeWidth=1;" parent="1" vertex="1">
           <mxGeometry x="910" y="41" width="440" height="2245" as="geometry" />
         </mxCell>
-        <mxCell id="laneh2" value="信息系统 / 销售物流" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#B8C0CA;strokeWidth=1;fontSize=12.5;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
+        <mxCell id="laneh2" value="信息系统 / 成本" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#B8C0CA;strokeWidth=1;fontSize=12.5;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
           <mxGeometry x="910" y="41" width="440" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="title" value="微粉管理业务流程图" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#111827;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+        <mxCell id="title" value="提锌管理业务流程图" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#111827;strokeColor=none;fillColor=none;" parent="1" vertex="1">
           <mxGeometry x="30" y="3" width="1290" height="34" as="geometry" />
         </mxCell>
         <mxCell id="edge1" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n1" target="v_n2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n2" target="v_n3" edge="1">
+        <mxCell id="edge2" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n2" target="v_d0" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n3" target="v_d0" edge="1">
+        <mxCell id="edge3" value="值得" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d0" target="v_n3" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge4" value="合格" style="rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d0" target="v_n4" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="edge5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" edge="1">
+        <mxCell id="edge4" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="v_d0" target="v_n2" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="630" y="648" />
-              <mxPoint x="630" y="649" />
-              <mxPoint x="1140" y="649" />
-              <mxPoint x="1140" y="478" />
+              <mxPoint x="54" y="478" />
+              <mxPoint x="54" y="308" />
             </Array>
-            <mxPoint x="1118" y="648" as="sourcePoint" />
-            <mxPoint x="685" y="478" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n3" target="v_n4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="152" y="708" />
+              <mxPoint x="592" y="708" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="edge6" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n4" target="v_d1" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge7" value="达标" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d1" target="v_n5" edge="1">
+        <mxCell id="edge7" value="正常" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d1" target="v_n5" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge8" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#1F5FA8;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#1F5FA8;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="v_d1" target="v_n4" edge="1">
+        <mxCell id="edge8" value="结圈" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" source="v_d1" target="v_nfix" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="494" y="988" />
-              <mxPoint x="494" y="818" />
+              <mxPoint x="484" y="988" />
+              <mxPoint x="484" y="1046" />
+              <mxPoint x="152" y="1046" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge9" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n5" target="v_d2" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="edge10" value="返磨·复检" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#1F5FA8;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#1F5FA8;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="v_d2" target="v_n5" edge="1">
+        <mxCell id="edge9" value="清理后复窑" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" parent="1" source="v_nfix" target="v_n4" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="494" y="1328" />
-              <mxPoint x="494" y="1158" />
+              <mxPoint x="152" y="928" />
+              <mxPoint x="592" y="928" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge11" value="达标" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d2" target="v_d3" edge="1">
+        <mxCell id="edge10" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n5" target="v_d2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge12" value="合格" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d3" target="v_n6" edge="1">
+        <mxCell id="edge11" value="达标" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d2" target="v_n6" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge13" value="不合格" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" source="v_d3" target="v_nbad" edge="1">
+        <mxCell id="edge12" value="低品位" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#1F5FA8;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#1F5FA8;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" source="v_d2" target="v_nreturn" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="484" y="1498" />
-              <mxPoint x="484" y="1556" />
-              <mxPoint x="152" y="1556" />
+              <mxPoint x="484" y="1328" />
+              <mxPoint x="484" y="1386" />
+              <mxPoint x="152" y="1386" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge14" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n6" target="v_n7" edge="1">
+        <mxCell id="edge13" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#1F5FA8;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#1F5FA8;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="v_nreturn" target="v_n3" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="592" y="1728" />
-              <mxPoint x="1032" y="1728" />
+              <mxPoint x="54" y="1328" />
+              <mxPoint x="54" y="648" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge15" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n7" target="v_n8" edge="1">
+        <mxCell id="edge14" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n6" target="v_d3" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge16" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n8" target="v_n9" edge="1">
+        <mxCell id="edge15" value="达标·返烧结" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d3" target="v_n7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="592" y="1782" />
+              <mxPoint x="1032" y="1782" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge16" value="否·禁返" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" source="v_d3" target="v_ndispose" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="484" y="1668" />
+              <mxPoint x="484" y="1726" />
+              <mxPoint x="152" y="1726" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge17" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n7" target="v_n8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge18" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n8" target="v_n9" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="v_n1" value="开始" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#374151;strokeWidth=1.4;fontSize=12;fontStyle=1;fontColor=#111827;" parent="1" vertex="1">
           <mxGeometry x="96" y="119" width="112" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="v_n2" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;看水工&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;冲渣池&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n2" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;除尘灰仓&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="63" y="272" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n3" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;微粉主控工&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;渣场&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
-          <mxGeometry x="503" y="442" width="178" height="72" as="geometry" />
+        <mxCell id="v_d0" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;锌含量值得&lt;br&gt;提锌？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
+          <mxGeometry x="56" y="432" width="192" height="92" as="geometry" />
         </mxCell>
-        <mxCell id="v_d0" value="品保检化验&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;水渣成分&lt;br&gt;合格？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
-          <mxGeometry x="496" y="580" width="192" height="92" as="geometry" />
+        <mxCell id="v_n3" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;管道输灰+配料造球&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+          <mxGeometry x="63" y="612" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n4" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;微粉主控工&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;皮带上料 → 烘干&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n4" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;回转窑&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="503" y="782" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_d1" value="&lt;font color=&quot;#6b7280&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;设备自动检测&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;入磨水分&lt;br&gt;≤1.0%？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
+        <mxCell id="v_d1" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;窑温区间/&lt;br&gt;结圈预警？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
           <mxGeometry x="496" y="942" width="192" height="92" as="geometry" />
         </mxCell>
-        <mxCell id="v_n5" value="&lt;b style=&quot;color: rgb(29, 78, 137); font-size: 11px;&quot;&gt;微粉主控工&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;立磨&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_nfix" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;停窑清理&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+          <mxGeometry x="63" y="952" width="178" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_n5" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;烟气收尘→锌粉&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="503" y="1122" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_d2" value="&lt;font color=&quot;#6b7280&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;品保检化验&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;比表面积达标？&lt;br&gt;S95≥400&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
+        <mxCell id="v_d2" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;锌粉ZnO品位&lt;br&gt;达标？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
           <mxGeometry x="496" y="1282" width="192" height="92" as="geometry" />
         </mxCell>
-        <mxCell id="v_d3" value="&lt;font color=&quot;#6b7280&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;品保检化验&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;成品质量合格？&lt;br&gt;含水/烧失/Cl&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
-          <mxGeometry x="496" y="1452" width="192" height="92" as="geometry" />
+        <mxCell id="v_nreturn" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;低品位返料仓&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+          <mxGeometry x="63" y="1292" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_nbad" value="&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;不合格品隔离仓（没有这块，因为化验存在滞后性，化验出来已经入仓了）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
-          <mxGeometry x="63" y="1462" width="178" height="72" as="geometry" />
+        <mxCell id="v_n6" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;铁渣（窑渣）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+          <mxGeometry x="503" y="1462" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n6" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;微分主控工&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;入仓（按等级分仓）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
-          <mxGeometry x="503" y="1632" width="178" height="72" as="geometry" />
+        <mxCell id="v_d3" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;返烧结闸门：&lt;br&gt;Zn/碱是否达标？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
+          <mxGeometry x="496" y="1622" width="192" height="92" as="geometry" />
         </mxCell>
-        <mxCell id="v_n7" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;系统自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;微粉实绩（产量/成本/质量）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_ndispose" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;禁返·建材/堆存&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+          <mxGeometry x="63" y="1632" width="178" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v_n7" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;系统自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;铁渣实绩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="1802" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n8" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;物流/微粉/供销&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;外销&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n8" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;系统自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;锌粉产量/品位/外销实绩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="1972" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n9" value="结束" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#374151;strokeWidth=1.4;fontSize=12;fontStyle=1;fontColor=#111827;" parent="1" vertex="1">
           <mxGeometry x="976" y="2159" width="112" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="note1" value="高炉废水冲渣、铁渣入水渣池【原文】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="264" y="292" width="200" height="32" as="geometry" />
+        <mxCell id="note1" value="除尘灰成分检测Zn/K/Na/TFe/C/Cl&lt;br&gt;【示例·待确认】&lt;br&gt;有害元素平衡台账：Zn/K/Na/Pb循环富&lt;br&gt;集须设排出通道【示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="264" y="271" width="200" height="74" as="geometry" />
         </mxCell>
-        <mxCell id="note2" value="无人抓渣行车→皮带→微粉渣场【原文】&lt;br&gt;渣场含水/堆存周期影响入磨水分&lt;br&gt;【示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="700" y="442" width="200" height="60" as="geometry" />
+        <mxCell id="note2" value="混合料Zn&amp;gt;6%(经济性优选)/Zn&amp;gt;2%(火法&lt;br&gt;回收下限)【公开·中国炼铁网】&lt;br&gt;否→改走直接返烧结或水洗提盐；&lt;br&gt;Zn/K/Na/Pb须防止入炉循环富集" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="264" y="441" width="200" height="74" as="geometry" />
         </mxCell>
-        <mxCell id="note3" value="玻璃体≥85%、密度≥2.8g/cm³、放射&lt;br&gt;性IRa/Iγ≤1.0&lt;br&gt;【公开·GB/T18046-2017】&lt;br&gt;不合格→退货/改判用途【原文+示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="710" y="570" width="200" height="74" as="geometry" />
+        <mxCell id="note3" value="配料混料/加湿造球(强混造球工艺)&lt;br&gt;【典型·行业通行，非该厂实测】&lt;br&gt;Zn&amp;gt;6%、含铁&amp;lt;30%；含水10%~12%；外配&lt;br&gt;焦粉约13%【公开/典型】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="264" y="611" width="200" height="74" as="geometry" />
         </mxCell>
-        <mxCell id="note4" value="入磨水分≤1.0%【公开·GB/T18046】&lt;br&gt;否→蓝回烘干·延长烘干/提热风温度&lt;br&gt;【示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="704" y="958" width="200" height="60" as="geometry" />
+        <mxCell id="note4" value="高温段1100~1250℃(提锌模式950~&lt;br&gt;1150)；C/O 1.2~1.4&lt;br&gt;停留3~4h；&amp;gt;1300℃易烧结结圈&lt;br&gt;【公开·专利CN119491075A等】&lt;br&gt;沉降室→余热锅炉→布袋收尘→烟气脱硫&lt;br&gt;→水淬磁选(详见要点表)&lt;br&gt;【典型·待现场核】&lt;br&gt;原文工艺流程图：烟气→余热锅炉→表面&lt;br&gt;冷却器→袋式除尘器→氧化锌；飞灰→水&lt;br&gt;洗除盐→配料；烟气→引风机→并入烧结&lt;br&gt;烟气；含铁炉渣→冷却→筛分→破碎→烧&lt;br&gt;结配料。" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="704" y="725" width="200" height="186" as="geometry" />
         </mxCell>
-        <mxCell id="note5" value="立磨参数(出磨风温/辊压/选粉机转速/&lt;br&gt;风量)按设备厂家设定【示例·待确认】&lt;br&gt;原文工艺流程图：渣场→配料→带式输送&lt;br&gt;机→缓冲仓→选粉机矿渣立磨（烟气炉供&lt;br&gt;热）→收粉器袋式除尘器→空气斜槽→斗&lt;br&gt;提机→水渣微粉仓；粗粉经磁选回收金属&lt;br&gt;铁，返料回磨。" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="704" y="1100" width="200" height="116" as="geometry" />
+        <mxCell id="note5" value="窑温&amp;gt;1300℃或结圈报警→停窑清理&lt;br&gt;【公开】&lt;br&gt;控配碳量、限高温段温度、精确配料、避&lt;br&gt;免下料异常" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="704" y="951" width="200" height="74" as="geometry" />
         </mxCell>
-        <mxCell id="note6" value="比表面积&lt;br&gt;S105≥500/S95≥400/S75≥300 m²&lt;br&gt;/kg【公开·GB/T18046-2017】&lt;br&gt;否→蓝回立磨·调选粉机转速/辊压后复&lt;br&gt;检；按等级分仓定价" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="704" y="1284" width="200" height="88" as="geometry" />
+        <mxCell id="note6" value="结圈处理：控配碳、限温、精确配料&lt;br&gt;【典型】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="264" y="965" width="200" height="46" as="geometry" />
         </mxCell>
-        <mxCell id="note7" value="含水≤1.0%、烧失≤1.0%、Cl⁻&lt;br&gt;≤0.06%、SO₃≤4.0%、不溶物≤3.0%&lt;br&gt;【公开】&lt;br&gt;活性指数7d/28d为养护龄期——结果回&lt;br&gt;写非在线联锁&lt;br&gt;不合格→红隔离仓·禁外销/降级回磨" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="704" y="1447" width="200" height="102" as="geometry" />
+        <mxCell id="note7" value="烟气沉降室(锌氧化空间)+余热锅炉(约&lt;br&gt;550℃回收蒸汽)&lt;br&gt;布袋收尘过滤风速0.8~1.2m/min，品位&lt;br&gt;从前往后递增【公开】&lt;br&gt;次氧化锌ZnO一般30%~40%(商品级45%~&lt;br&gt;65%)【公开】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="704" y="1107" width="200" height="102" as="geometry" />
         </mxCell>
-        <mxCell id="note8" value="禁止外销；降级或回磨处理；质量实绩回&lt;br&gt;写LIMS【示例·待确认】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="264" y="1475" width="200" height="46" as="geometry" />
+        <mxCell id="note8" value="外销锌冶炼厂要求ZnO≥30%~40%&lt;br&gt;【公开】&lt;br&gt;低品位余热锅炉灰Zn 15%~30%→返料/&lt;br&gt;单独处理【公开】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="704" y="1291" width="200" height="74" as="geometry" />
         </mxCell>
-        <mxCell id="note9" value="按S95/S105/S75分仓，对应不同外销单&lt;br&gt;价【公开+示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="704" y="1645" width="200" height="46" as="geometry" />
+        <mxCell id="note9" value="低品位灰返回配料；窑尾负压越大返料越&lt;br&gt;多【公开】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="264" y="1305" width="200" height="46" as="geometry" />
         </mxCell>
-        <mxCell id="note10" value="二期981600+981609→MQ &lt;br&gt;TQ-MP-MATCONSUMPTION每班&lt;br&gt;一期272454+273252→主数据水渣物料&lt;br&gt;消耗【原文】&lt;br&gt;质量实绩回写LIMS；产量−销量=库存对&lt;br&gt;账【示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="1144" y="1787" width="200" height="102" as="geometry" />
+        <mxCell id="note10" value="水渣→水淬+冷却破碎磁选，富铁料返烧&lt;br&gt;结【典型】&lt;br&gt;铁渣残Zn&amp;lt;0.5%~0.6%、TFe~60%、金属&lt;br&gt;化率&amp;gt;50%【公开】&lt;br&gt;单位：%，除尘灰/窑渣成分分级，非高&lt;br&gt;炉入炉负荷；受入侧见高炉图「入炉Zn/&lt;br&gt;碱负荷是否受控？」" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="704" y="1440" width="200" height="116" as="geometry" />
         </mxCell>
-        <mxCell id="note11" value="地磅MQ &lt;br&gt;LOGISTIS-AT-SALE_TRANSPORT_ACTUA&lt;br&gt;L_DATA当天销售量【原文】&lt;br&gt;发货—签收闭环【示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+        <mxCell id="note11" value="残Zn&amp;lt;0.5%~0.6%；碱分级&lt;br&gt;&amp;lt;0.5/0.5-1/&amp;gt;1%；碱&amp;gt;2.5%或Zn&amp;gt;1%不&lt;br&gt;宜返烧结&lt;br&gt;单位：%，除尘灰/窑渣成分分级，非高&lt;br&gt;炉入炉负荷；受入侧见高炉图「入炉Zn/&lt;br&gt;碱负荷是否受控？」【公开】&lt;br&gt;FALSE→禁返、转建材/堆存(危废属性以&lt;br&gt;当地生态环境主管部门认定为准)&lt;br&gt;闭环：源头成分闸门达标(%) → 受入负&lt;br&gt;荷闸门受控(kg/t) → FALSE 禁返并通&lt;br&gt;报造块+高炉+提锌" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="704" y="1582" width="200" height="172" as="geometry" />
+        </mxCell>
+        <mxCell id="note12" value="外运建材/堆存(需按危废鉴别)；与提锌&lt;br&gt;闭环对接【公开+示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="264" y="1645" width="200" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="note13" value="每条铁渣运输流程结束 MQ &lt;br&gt;YGYARD_FLOW_TOPIC 上抛→成本板块&lt;br&gt;【原文】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
+          <mxGeometry x="1144" y="1808" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="note14" value="次氧化锌产量(t)/ZnO品位(%)/外销计&lt;br&gt;量→销售+成本【示例·原图缺】&lt;br&gt;窑渣返烧结发向→原料/烧结配料；蒸汽&lt;br&gt;余热收益【示例·公开案例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
           <mxGeometry x="1144" y="1971" width="200" height="74" as="geometry" />
         </mxCell>
-        <mxCell id="legend" value="依据《炼铁智能应用流程梳理》六、微粉管理　｜　图例：圆角框=工序　菱形=判定　虚线框=说明注释　──▶ 主流程　- -▶ 红=异常 / 退回　- -▶ 蓝=数据 / 回传　｜　框内首行蓝字=岗位 / 角色；资料未明确者统一标注 XXX，系统自动环节标注“系统自动”" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#6B7280;strokeColor=none;fillColor=none;whiteSpace=wrap;" parent="1" vertex="1">
+        <mxCell id="legend" value="依据《炼铁智能应用流程梳理》七、提锌管理　｜　图例：圆角框=工序　菱形=判定　虚线框=说明注释　──▶ 主流程　- -▶ 红=异常 / 退回　- -▶ 蓝=数据 / 回传　｜　框内首行蓝字=岗位 / 角色；资料未明确者统一标注 XXX，系统自动环节标注“系统自动”" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#6B7280;strokeColor=none;fillColor=none;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="30" y="2294" width="1290" height="26" as="geometry" />
         </mxCell>
       </root>
