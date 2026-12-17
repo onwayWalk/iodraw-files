@@ -44,6 +44,10 @@
         </mxCell>
         <mxCell id="edge5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1118" y="649" />
+              <mxPoint x="686" y="649" />
+            </Array>
             <mxPoint x="1118" y="648" as="sourcePoint" />
             <mxPoint x="685" y="478" as="targetPoint" />
           </mxGeometry>
