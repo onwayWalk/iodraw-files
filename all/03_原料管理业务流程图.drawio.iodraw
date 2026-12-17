@@ -58,7 +58,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge7" value="正常" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d2" target="v_n5" edge="1">
+        <mxCell id="edge7" value="正常" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d2" target="v_n5" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="edge8" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="v_d2" target="v_n5" edge="1">
@@ -94,7 +94,7 @@
           <mxGeometry x="936" y="942" width="192" height="92" as="geometry" />
         </mxCell>
         <mxCell id="v_n5" value="&lt;b style=&quot;font-size: 11px; color: rgb(29, 78, 137);&quot;&gt;原料主控工&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;供料（恒流量/取料边界）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
-          <mxGeometry x="943" y="1122" width="178" height="72" as="geometry" />
+          <mxGeometry x="590" y="1128" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n6" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;系统自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;供料实绩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="1292" width="178" height="72" as="geometry" />
