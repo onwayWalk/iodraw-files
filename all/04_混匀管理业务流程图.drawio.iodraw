@@ -165,6 +165,9 @@
         <mxCell id="legend" value="依据《炼铁智能应用流程梳理》四、混匀管理　｜　图例：圆角框=工序　菱形=判定　虚线框=说明注释　──▶ 主流程　- -▶ 红=异常 / 退回　- -▶ 蓝=数据 / 回传　｜　框内首行蓝字=岗位 / 角色；资料未明确者统一标注 XXX，系统自动环节标注“系统自动”" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontColor=#6B7280;strokeColor=none;fillColor=none;whiteSpace=wrap;" parent="1" vertex="1">
           <mxGeometry x="30" y="1954" width="1290" height="26" as="geometry" />
         </mxCell>
+        <mxCell id="88TB1tbAAwkoH04fyfFa-1" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;原料主控/ 二级模型&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;供料&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="530" y="1110" width="178" height="72" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
