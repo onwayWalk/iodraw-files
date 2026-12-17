@@ -118,7 +118,7 @@
         <mxCell id="v_n6" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;生产技术部&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;下发配料计划&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="63" y="952" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n7" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;原料主控/ 二级模型&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;供料&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n7" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;&amp;nbsp;二级模型&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;上料&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="1122" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n8" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;中控 / 自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;下料造堆&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
@@ -166,7 +166,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="88TB1tbAAwkoH04fyfFa-1" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;原料主控&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;供料&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" vertex="1" parent="1">
-          <mxGeometry x="540" y="1130" width="190" height="72" as="geometry" />
+          <mxGeometry x="540" y="1122" width="190" height="72" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
