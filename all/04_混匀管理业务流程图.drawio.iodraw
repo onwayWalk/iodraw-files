@@ -120,7 +120,7 @@
         <mxCell id="v_n5" value="&lt;b style=&quot;font-size: 11px; color: rgb(29, 78, 137);&quot;&gt;生产技术部 / 铁厂/财务/供销&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;测算-讨论-调整-确认&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="63" y="782" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n6" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;生产技术科&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;下发配料计划&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n6" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;生产技术部&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;下发配料计划&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="63" y="952" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n7" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;中控 / 二级模型&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;上料&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
