@@ -139,7 +139,7 @@
         <mxCell id="v_n7" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;系统自动&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;微粉实绩（产量/成本/质量）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="1802" width="178" height="72" as="geometry" />
         </mxCell>
-        <mxCell id="v_n8" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;外销&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
+        <mxCell id="v_n8" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;物流/微粉/供销&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;外销&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="943" y="1972" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n9" value="结束" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#374151;strokeWidth=1.4;fontSize=12;fontStyle=1;fontColor=#111827;" parent="1" vertex="1">
