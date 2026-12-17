@@ -28,7 +28,7 @@
         <mxCell id="edge1" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n1" target="v_n2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge2" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n2" target="v_n3" edge="1">
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n2" target="v_n3" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="edge3" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n3" target="v_d0" edge="1">
