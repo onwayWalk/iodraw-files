@@ -96,24 +96,28 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge14" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n6" target="v_d3" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="edge14" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="592" y="1622" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="edge15" value="达标·返烧结" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d3" target="v_n7" edge="1">
+        <mxCell id="edge15" value="达标·返烧结" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" target="v_n7" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="592" y="1782" />
               <mxPoint x="1032" y="1782" />
             </Array>
+            <mxPoint x="592" y="1714" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge16" value="否·禁返" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" source="v_d3" target="v_ndispose" edge="1">
+        <mxCell id="edge16" value="否·禁返" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#C0201B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#C0201B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" target="v_ndispose" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="484" y="1668" />
               <mxPoint x="484" y="1726" />
               <mxPoint x="152" y="1726" />
             </Array>
+            <mxPoint x="496" y="1668" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="edge17" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n7" target="v_n8" edge="1">
@@ -154,9 +158,6 @@
         </mxCell>
         <mxCell id="v_n6" value="&lt;b style=&quot;color: rgb(29, 78, 137); font-size: 11px;&quot;&gt;提锌主控/原料主控&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;铁渣（窑渣）&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="503" y="1462" width="178" height="72" as="geometry" />
-        </mxCell>
-        <mxCell id="v_d3" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;返烧结闸门：&lt;br&gt;Zn/碱是否达标？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
-          <mxGeometry x="496" y="1622" width="192" height="92" as="geometry" />
         </mxCell>
         <mxCell id="v_ndispose" value="&lt;b style=&quot;font-size:11px;color:#1D4E89&quot;&gt;XXX&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;禁返·建材/堆存&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
           <mxGeometry x="63" y="1632" width="178" height="72" as="geometry" />
@@ -199,9 +200,6 @@
         </mxCell>
         <mxCell id="note10" value="水渣→水淬+冷却破碎磁选，富铁料返烧&lt;br&gt;结【典型】&lt;br&gt;铁渣残Zn&amp;lt;0.5%~0.6%、TFe~60%、金属&lt;br&gt;化率&amp;gt;50%【公开】&lt;br&gt;单位：%，除尘灰/窑渣成分分级，非高&lt;br&gt;炉入炉负荷；受入侧见高炉图「入炉Zn/&lt;br&gt;碱负荷是否受控？」" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
           <mxGeometry x="704" y="1440" width="200" height="116" as="geometry" />
-        </mxCell>
-        <mxCell id="note11" value="残Zn&amp;lt;0.5%~0.6%；碱分级&lt;br&gt;&amp;lt;0.5/0.5-1/&amp;gt;1%；碱&amp;gt;2.5%或Zn&amp;gt;1%不&lt;br&gt;宜返烧结&lt;br&gt;单位：%，除尘灰/窑渣成分分级，非高&lt;br&gt;炉入炉负荷；受入侧见高炉图「入炉Zn/&lt;br&gt;碱负荷是否受控？」【公开】&lt;br&gt;FALSE→禁返、转建材/堆存(危废属性以&lt;br&gt;当地生态环境主管部门认定为准)&lt;br&gt;闭环：源头成分闸门达标(%) → 受入负&lt;br&gt;荷闸门受控(kg/t) → FALSE 禁返并通&lt;br&gt;报造块+高炉+提锌" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
-          <mxGeometry x="704" y="1582" width="200" height="172" as="geometry" />
         </mxCell>
         <mxCell id="note12" value="外运建材/堆存(需按危废鉴别)；与提锌&lt;br&gt;闭环对接【公开+示例】" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;fillColor=#FCFCFC;strokeColor=#9A9A9A;strokeWidth=0.9;fontSize=10;fontColor=#4A5560;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;spacingTop=2;spacingBottom=2;" parent="1" vertex="1">
           <mxGeometry x="264" y="1645" width="200" height="46" as="geometry" />
