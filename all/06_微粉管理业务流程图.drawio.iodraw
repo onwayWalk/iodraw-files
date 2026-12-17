@@ -117,7 +117,7 @@
           <mxGeometry x="63" y="272" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_n3" value="&lt;font color=&quot;#1d4e89&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;微粉主控工&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1F2937&quot;&gt;渣场&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12;fontColor=#1F2937;spacing=3;" parent="1" vertex="1">
-          <mxGeometry x="63" y="442" width="178" height="72" as="geometry" />
+          <mxGeometry x="503" y="442" width="178" height="72" as="geometry" />
         </mxCell>
         <mxCell id="v_d0" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;XXX&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;入厂水渣成分&lt;br&gt;合格？&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
           <mxGeometry x="936" y="602" width="192" height="92" as="geometry" />
