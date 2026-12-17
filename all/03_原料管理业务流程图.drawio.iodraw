@@ -61,7 +61,7 @@
         <mxCell id="edge7" value="正常" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_d2" target="v_n5" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge9" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n5" target="v_n6" edge="1">
+        <mxCell id="edge9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n5" target="v_n6" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="edge10" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;html=1;strokeWidth=1.4;strokeColor=#2B2B2B;endArrow=block;endFill=1;fontSize=10;fontStyle=1;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="v_n6" target="v_n7" edge="1">
@@ -81,14 +81,6 @@
         </mxCell>
         <mxCell id="v_d1" value="&lt;span style=&quot;font-size:10px;color:#6B7280&quot;&gt;生产技术部/审计/财务/炼铁厂/供销 一起盘&lt;/span&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;盘库盈亏？&lt;br&gt;账实差&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
           <mxGeometry x="496" y="772" width="192" height="92" as="geometry" />
-        </mxCell>
-        <mxCell id="0WIuqDtC8Lqat-1LpwF7-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="v_d2" target="lane1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="0WIuqDtC8Lqat-1LpwF7-2" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="0WIuqDtC8Lqat-1LpwF7-1">
-          <mxGeometry x="0.0069" y="4" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="v_d2" value="&lt;b style=&quot;font-size: 11px; color: rgb(29, 78, 137);&quot;&gt;原料主控工&lt;/b&gt;&lt;b style=&quot;font-size: 10px;&quot;&gt;&lt;font color=&quot;#6b7280&quot;&gt;/二级模型&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;b style=&quot;font-size:11.5px;color:#1F2937&quot;&gt;料流中断/欠料？&lt;br&gt;流量&amp;lt;80%&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#B8891F;strokeWidth=1.8;fontSize=11.5;fontColor=#1F2937;spacing=2;" parent="1" vertex="1">
           <mxGeometry x="936" y="942" width="192" height="92" as="geometry" />
