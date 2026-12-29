@@ -13,8 +13,8 @@
         <mxCell id="aYfOZ3O2WcYBAH2gvdAw-3" value="销售合同 子公司-供应商&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="294" y="360" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="aYfOZ3O2WcYBAH2gvdAw-4" value="采购合同 林钢-子公司" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="120" y="360" width="120" height="60" as="geometry" />
+        <mxCell id="aYfOZ3O2WcYBAH2gvdAw-4" value="采购订单 林钢-子公司" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="460" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
